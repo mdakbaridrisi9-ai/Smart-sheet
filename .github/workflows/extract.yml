@@ -1,0 +1,43 @@
+
+name: Extract SMART SHEET ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Extract ZIP File
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y unzip
+
+          if [ -f "smart-sheet.zip" ]; then
+            unzip -o smart-sheet.zip -d .
+            echo "ZIP extracted successfully"
+          else
+            echo "smart-sheet.zip not found"
+            exit 1
+          fi
+
+      - name: Commit Extracted Files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Extract SMART SHEET project files"
+            git push
+          else
+            echo "No new files to commit"
+          fi
