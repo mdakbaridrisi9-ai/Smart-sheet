@@ -1,0 +1,6 @@
+{
+  "name": "SMART SHEET",
+  "description": "SMART SHEET — Create • Calculate • Organize • Analyze. A full-featured professional spreadsheet application with real formulas, charts, Excel/CSV/PDF compatibility, and local IndexedDB storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,297 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ss-primary: #107c41;
+  --ss-primary-hover: #0d6635;
+  --ss-primary-dark: #0a522a;
+  --ss-primary-soft: #e6f4ec;
+  --ss-primary-border: #b7dec8;
+  --ss-accent: #185c37;
+
+  --ss-titlebar-bg: #107c41;
+  --ss-titlebar-text: #ffffff;
+  --ss-tabbar-bg: #107c41;
+  --ss-tabbar-text: #e6f4ec;
+  --ss-tabbar-active-bg: #f3f5f4;
+  --ss-tabbar-active-text: #107c41;
+
+  --ss-ribbon-bg: #f3f5f4;
+  --ss-ribbon-surface: #ffffff;
+  --ss-ribbon-border: #d8dedb;
+  --ss-ribbon-text: #1f2924;
+  --ss-ribbon-muted: #5a665f;
+  --ss-ribbon-hover: #e2ebe6;
+  --ss-ribbon-active: #cee3d7;
+
+  --ss-formulabar-bg: #ffffff;
+  --ss-grid-bg: #ffffff;
+  --ss-grid-line: #d9e0dc;
+  --ss-header-bg: #f0f3f1;
+  --ss-header-hover: #e2ebe6;
+  --ss-header-active-bg: #d4e8dc;
+  --ss-header-active-text: #0d6635;
+  --ss-header-text: #445049;
+  --ss-header-border: #c8d1cc;
+
+  --ss-cell-text: #151a17;
+  --ss-selection-border: #107c41;
+  --ss-selection-fill: rgba(16, 124, 65, 0.11);
+
+  --ss-sheetbar-bg: #eef2f0;
+  --ss-statusbar-bg: #f3f5f4;
+  --ss-statusbar-text: #3a453f;
+  --ss-panel-bg: #ffffff;
+  --ss-panel-text: #18201b;
+  --ss-panel-border: #d5dcd8;
+  --ss-input-bg: #ffffff;
+  --ss-input-border: #c5cec9;
+  --ss-btn-bg: #107c41;
+  --ss-btn-text: #ffffff;
+  --ss-sidebar-bg: #ffffff;
+  --ss-font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ss-radius: 6px;
+  --ss-ribbon-height: 82px;
+  --ss-sidebar-width: 224px;
+  --ss-density-scale: 1;
+  --ss-icon-stroke: 1.9;
+  --ss-shadow: 0 8px 28px rgba(10, 26, 17, 0.14);
+}
+
+.theme-blue {
+  --ss-primary: #185abd;
+  --ss-primary-hover: #144998;
+  --ss-primary-dark: #0f3875;
+  --ss-primary-soft: #e8f0fe;
+  --ss-primary-border: #b8d0f5;
+  --ss-accent: #104088;
+  --ss-titlebar-bg: #185abd;
+  --ss-tabbar-bg: #185abd;
+  --ss-tabbar-text: #e8f0fe;
+  --ss-tabbar-active-bg: #f2f5fa;
+  --ss-tabbar-active-text: #185abd;
+  --ss-ribbon-bg: #f2f5fa;
+  --ss-ribbon-border: #d4dce8;
+  --ss-ribbon-hover: #e1e8f4;
+  --ss-ribbon-active: #cddbf0;
+  --ss-header-bg: #eff2f7;
+  --ss-header-active-bg: #d3e1f7;
+  --ss-header-active-text: #144998;
+  --ss-selection-border: #185abd;
+  --ss-selection-fill: rgba(24, 90, 189, 0.11);
+}
+
+.theme-purple {
+  --ss-primary: #6b3fa0;
+  --ss-primary-hover: #573184;
+  --ss-primary-dark: #442569;
+  --ss-primary-soft: #f2ebf9;
+  --ss-primary-border: #d5c1eb;
+  --ss-accent: #522d7d;
+  --ss-titlebar-bg: #6b3fa0;
+  --ss-tabbar-bg: #6b3fa0;
+  --ss-tabbar-text: #f2ebf9;
+  --ss-tabbar-active-bg: #f5f2f9;
+  --ss-tabbar-active-text: #6b3fa0;
+  --ss-ribbon-bg: #f5f2f9;
+  --ss-ribbon-border: #ddd5e8;
+  --ss-ribbon-hover: #e9e0f3;
+  --ss-ribbon-active: #dacae9;
+  --ss-header-bg: #f3f0f7;
+  --ss-header-active-bg: #e2d4f0;
+  --ss-header-active-text: #573184;
+  --ss-selection-border: #6b3fa0;
+  --ss-selection-fill: rgba(107, 63, 160, 0.11);
+}
+
+.dark {
+  --ss-primary: #22a35d;
+  --ss-primary-hover: #1d8f51;
+  --ss-primary-dark: #146b3c;
+  --ss-primary-soft: #1a3326;
+  --ss-primary-border: #28573e;
+  --ss-accent: #27b96b;
+
+  --ss-titlebar-bg: #111915;
+  --ss-titlebar-text: #e8f0eb;
+  --ss-tabbar-bg: #111915;
+  --ss-tabbar-text: #9eb0a6;
+  --ss-tabbar-active-bg: #1b2420;
+  --ss-tabbar-active-text: #4ad086;
+
+  --ss-ribbon-bg: #1b2420;
+  --ss-ribbon-surface: #232f29;
+  --ss-ribbon-border: #2d3b34;
+  --ss-ribbon-text: #e5ece8;
+  --ss-ribbon-muted: #8fa197;
+  --ss-ribbon-hover: #28362f;
+  --ss-ribbon-active: #234733;
+
+  --ss-formulabar-bg: #18201c;
+  --ss-grid-bg: #141a17;
+  --ss-grid-line: #27322c;
+  --ss-header-bg: #1d2621;
+  --ss-header-hover: #28342e;
+  --ss-header-active-bg: #1e3b2b;
+  --ss-header-active-text: #4ad086;
+  --ss-header-text: #9eb0a6;
+  --ss-header-border: #2d3b34;
+
+  --ss-cell-text: #e6eee9;
+  --ss-selection-border: #32c373;
+  --ss-selection-fill: rgba(50, 195, 115, 0.16);
+
+  --ss-sheetbar-bg: #161d19;
+  --ss-statusbar-bg: #111815;
+  --ss-statusbar-text: #9eb0a6;
+  --ss-panel-bg: #1b2420;
+  --ss-panel-text: #e8f0eb;
+  --ss-panel-border: #2e3c35;
+  --ss-input-bg: #121815;
+  --ss-input-border: #314038;
+  --ss-btn-bg: #107c41;
+  --ss-btn-text: #ffffff;
+  --ss-sidebar-bg: #ffffff;
+  --ss-font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ss-radius: 6px;
+  --ss-ribbon-height: 82px;
+  --ss-sidebar-width: 224px;
+  --ss-density-scale: 1;
+  --ss-icon-stroke: 1.9;
+  --ss-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--ss-font-family);
+  background: var(--ss-grid-bg);
+  color: var(--ss-cell-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Theme Studio dynamic icon stroke weight */
+[data-icon-style="bold"] svg.lucide {
+  stroke-width: 2.35;
+}
+[data-icon-style="thin"] svg.lucide {
+  stroke-width: 1.45;
+}
+
+/* Theme Studio primary button style variants */
+.ss-btn-primary {
+  background-color: var(--ss-btn-bg);
+  color: var(--ss-btn-text);
+  border: 1px solid var(--ss-btn-bg);
+  border-radius: var(--ss-radius);
+  transition: opacity 120ms ease, background-color 120ms ease;
+}
+.ss-btn-primary:hover {
+  opacity: 0.92;
+}
+[data-btn-style="soft"] .ss-btn-primary {
+  background-color: var(--ss-primary-soft);
+  color: var(--ss-primary);
+  border-color: var(--ss-primary-border);
+}
+[data-btn-style="outline"] .ss-btn-primary {
+  background-color: transparent;
+  color: var(--ss-primary);
+  border: 1.5px solid var(--ss-primary);
+}
+
+/* Responsive safe sidebar width on desktop */
+@media (min-width: 1024px) {
+  .ss-themed-sidebar {
+    width: var(--ss-sidebar-width);
+  }
+}
+
+/* Safe area padding for installed mobile PWAs */
+@supports (padding: env(safe-area-inset-bottom)) {
+  .ss-safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dedicated thin scrollbars strictly inside grid & ribbon */
+.ss-scroll::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+.ss-scroll::-webkit-scrollbar-track {
+  background: var(--ss-sheetbar-bg);
+}
+.ss-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 115, 108, 0.45);
+  border: 2px solid var(--ss-sheetbar-bg);
+  border-radius: 6px;
+}
+.ss-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(80, 96, 88, 0.72);
+}
+.ss-scroll::-webkit-scrollbar-corner {
+  background: var(--ss-sheetbar-bg);
+}
+
+.ss-ribbon-scroll::-webkit-scrollbar {
+  height: 5px;
+}
+.ss-ribbon-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.ss-ribbon-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 115, 108, 0.25);
+  border-radius: 4px;
+}
+
+/* Marching ants for copy/cut selection */
+@keyframes ss-dash {
+  to {
+    stroke-dashoffset: -12;
+  }
+}
+
+.ss-marching-ants {
+  background-image: linear-gradient(90deg, var(--ss-primary) 50%, transparent 50%),
+    linear-gradient(90deg, var(--ss-primary) 50%, transparent 50%),
+    linear-gradient(0deg, var(--ss-primary) 50%, transparent 50%),
+    linear-gradient(0deg, var(--ss-primary) 50%, transparent 50%);
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  background-size: 8px 2px, 8px 2px, 2px 8px, 2px 8px;
+  background-position: 0 0, 100% 100%, 0 100%, 100% 0;
+  animation: ss-border-dance 0.6s infinite linear;
+}
+
+@keyframes ss-border-dance {
+  0% {
+    background-position: 0 0, 100% 100%, 0 100%, 100% 0;
+  }
+  100% {
+    background-position: 16px 0, calc(100% - 16px) 100%, 0 calc(100% - 16px), 100% 16px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  body {
+    overflow: visible !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
